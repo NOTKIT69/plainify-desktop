@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plainify</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand"><div class="logo">P</div><div><b>Plainify</b><small>DESKTOP CLIPBOARD CLEANER</small></div></div>
+    <div class="version">WINDOWS DESKTOP · 2.0</div>
+  </header>
+  <section class="hero">
+    <div class="eyebrow">AUTOMATIC CLIPBOARD CLEANING</div>
+    <h1>Copy normally.<br><em>Paste without the mess.</em></h1>
+    <p>Plainify watches your clipboard in the background. When you copy rich text, it replaces the clipboard with plain text automatically.</p>
+  </section>
+  <section class="control">
+    <div class="state-icon" id="stateIcon">✓</div>
+    <div class="state-copy"><b id="stateTitle">Automatic cleaning is ON</b><span id="stateDescription">Copy formatted text from any app. Plainify cleans it in the background.</span></div>
+    <label class="switch"><input id="toggle" type="checkbox" checked><span></span></label>
+  </section>
+  <section class="stats">
+    <div class="stat"><small>FORMATTED COPIES CLEANED</small><b id="cleanCount">0</b></div>
+    <div class="stat"><small>LAST CLEANUP</small><b id="lastCleaned">—</b></div>
+    <div class="stat"><small>BACKGROUND STATUS</small><b class="online" id="backgroundStatus">RUNNING</b></div>
+  </section>
+  <section class="how">
+    <div class="section-title">HOW IT WORKS</div>
+    <div class="steps">
+      <div><span>01</span><b>Copy</b><p>Copy text from Word, a browser, PDF or another app.</p></div>
+      <div><span>02</span><b>Auto-clean</b><p>Rich formatting is removed from the clipboard.</p></div>
+      <div><span>03</span><b>Paste</b><p>Use Ctrl + V as usual. No extra shortcut needed.</p></div>
+    </div>
+  </section>
+  <div class="note"><b>Privacy:</b> Clipboard processing happens locally on this PC. Plainify does not upload, store or log your copied text.</div>
+  <footer><span>PLAINIFY</span><span>LESS STYLE. MORE CLARITY.</span></footer>
+</div>
+<script src="renderer.js"></script>
+</body></html>
